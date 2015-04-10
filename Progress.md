@@ -57,7 +57,7 @@
 
     <tr> <td colspan="4">Range Algorithms</td> <td /> <td /> </tr>
 
-    <tr> <td>New Algorithms</td> <td>fused_for_each</td> <th>N</th> <th>Y</th> <td>1.0</td> <td>boost/range/algorithm_ext/fused_for_each.hpp</td> </tr>
+    <tr> <td>New Algorithms</td> <td>fused_for_each</td> <th>N</th> <th>Y</th> <th>1.0</th> <td>boost/range/algorithm_ext/fused_for_each.hpp</td> </tr>
 
     <tr> <td colspan="4">Provided Ranges</td> <td /> <td /> </tr>
 
